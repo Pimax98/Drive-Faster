@@ -1,6 +1,12 @@
 # Drive Faster — Pimax Studio
 
+![Drive Faster Poster](drive-faster-poster.jpg)
+
 Phần mềm tăng tốc truyền tải Google Drive & Google Photos, tích hợp nén/giải nén và chép file siêu tốc dành riêng cho Windows.
+
+## Giao diện phần mềm
+
+![Giao diện Drive Faster](drive-faster-ui.png)
 
 ## Điểm mạnh nổi bật
 - **Tốc độ vượt trội:** Tối ưu băng thông truyền tải file dung lượng lớn lên/xuống Google Drive & Google Photos, hỗ trợ nhiều luồng song song, tự động tiếp tục khi rớt mạng và bỏ qua file trùng.
